@@ -13,8 +13,8 @@
 > **语言说明** —— 界面与代码内的文案以中文为主。若要改成其他语言，改动面其实很小
 > （集中在四个文件），见 [本地化](#本地化改成其他语言)。
 
-> **许可说明** —— 本项目采用 [MITNC-1.0](LICENSE)（MIT + NO CLAUDE）。欢迎参考思路与方法，
-> 但请不要完全照搬本项目的代码，也不要用于商业用途。
+> **许可说明** —— 本项目采用 [MITNC-1.0](LICENSE)（MIT + NO CLAUDE）。参考、学习可自由使用；
+> 如需用于商业用途，请先与我联系取得授权。
 
 ---
 
@@ -305,8 +305,8 @@ docs/               评估报告、对标分析、审查报告、留出验证记
 
 ## English
 
-> **License note** — This project uses [MITNC-1.0](LICENSE) (MIT + NO CLAUDE). You're welcome to
-> draw on the ideas and methods, but please do not copy the project wholesale or use it commercially.
+> **License note** — This project uses [MITNC-1.0](LICENSE) (MIT + NO CLAUDE). Free to use for
+> reference and learning; for commercial use, please contact me first to obtain permission.
 
 ### What this is
 
